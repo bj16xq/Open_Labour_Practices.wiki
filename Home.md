@@ -1,4 +1,15 @@
-**Welcome to the Open Labour Practices wiki!**
+**Welcome to the wiki for Open Labour Practices!**
+
+## About
+
+**What?** This repository features reusable resources for labour endeavours such as union governance and worker representation. The emphasis is on tools for labour unions.
+
+**Who?** The intended users are leaders in labour unions, but may be useful to non-unionized workers and the general public more broadly.
+
+**Why?** The purpose of using these resources are to support labour responsibilities ranging from union governance, meeting documentation and reflection activities for worker representatives.
+
+**How?** Resources on this repository are openly accessible. The expectation is that, should improvements be made, that they be openly shared in a similar manner (see details below).
+
 
 ## Overall Process
 
