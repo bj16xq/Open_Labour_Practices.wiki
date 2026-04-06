@@ -16,7 +16,7 @@
 **Passive Use**
 1. Check the preview of any given resource to determine if useful for your task(s).
 2. Read the explanation of the resource in the relevant Wiki subpage for additional information.
-3. Use the resource (i.e., download or copy text). If the resource is used for commercial purposes, ensure that the resource does not have a copyright license that precludes commercial use (e.g., CC BY-NC).
+3. Use the resource (i.e., download or copy text) in accordance with the designated copyright license or Fair Dealing/Fair Use.
 
 **Active Use**
 1. Use the resource as described above.
