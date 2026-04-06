@@ -1,4 +1,4 @@
-**Welcome to the wiki for Open Labour Practices!**
+**Welcome to the wiki for Ben Johnson's Open Labour Practices!**
 
 ## About
 
