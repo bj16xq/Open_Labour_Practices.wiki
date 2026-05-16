@@ -1,4 +1,4 @@
-**Welcome to the wiki for Ben Johnson's Open Labour Practices repisitory!**
+**Welcome to the wiki for Ben Johnson's repository for Open Practices in Organised Labour!**
 
 ## About
 
