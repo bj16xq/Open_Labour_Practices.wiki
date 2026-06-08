@@ -1,4 +1,4 @@
-**Welcome to the wiki for Ben Johnson's repository for Open Practices in Organised Labour!**
+**Welcome to the wiki for Ben Johnson's repository for Open Practices in Organised Labour (OPOL)!**
 
 ## About
 
@@ -16,7 +16,7 @@
 **Passive Use**
 1. Check the preview of any given resource to determine if it is useful for your task(s).
 2. Read the explanation of the resource in the relevant Wiki subpage for additional information.
-3. Use the resource (i.e., download or copy text) in accordance with the designated copyright license or Fair Dealing/Fair Use.
+3. Use the resource (i.e., download or copy text) in accordance with the designated copyright license or [Fair Dealing](https://library.nscad.ca/copyrightpages/fairdealing)/[Fair Use](https://ogc.harvard.edu/pages/copyright-and-fair-use).
 
 **Active Use**
 1. Use the resource as described above.
