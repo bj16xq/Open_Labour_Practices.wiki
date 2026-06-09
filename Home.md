@@ -6,12 +6,14 @@
 
 **Who?** The intended users are leaders in labour unions, but may be useful to non-unionized workers and the general public more broadly.
 
-**Why?** The purpose of using these resources are to support labour responsibilities ranging from union governance, meeting documentation and reflection activities for worker representatives.
+**Why?** The purpose of using these resources are to support labour responsibilities ranging from union governance, meeting documentation and reflection activities for worker representatives. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
 
 **How?** Resources on this repository are openly accessible. The expectation is that, should improvements be made, that they be openly shared in a similar manner (see details below).
 
 
 ## Overall Process
+
+As analysed by [OPOL research](https://osf.io/kfzns), the process of engaging in OPOL is inspired by David Wiley’s 5 Rs of open content. Read a definition of Wiley’s 5 Rs [at this link](https://opencontent.org/definition/).
 
 **Passive Use**
 1. Check the preview of any given resource to determine if it is useful for your task(s).
