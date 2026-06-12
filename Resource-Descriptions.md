@@ -1,4 +1,12 @@
-This page explains each OPOL resource in detail.
+This page explains each resource regarding the following details:
+* What does the resource provide?
+* Who is the intended user of the resource?
+* Why is the resource beneficial?
+* Where can the resource be accessed?
+* How can the resource be used?
+* Open license
+
+Additional details can be found within the resources themselves.
 
 ## Annual General Meeting agenda template
 
