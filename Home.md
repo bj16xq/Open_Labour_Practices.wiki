@@ -8,7 +8,7 @@
 
 **Why?** The purpose of using these resources are to support labour responsibilities ranging from union governance, meeting documentation and reflection activities for worker representatives. Users of these resources may also make their own adjustments that can be openly shared, which enables a cycle of constant improvement that benefits others.
 
-**How?** Resources on this repository are openly accessible. Previews are available to showcase the resource content without needing to download the file. If users make edits or improvements of the resource, it is expected that the updated resource(s) will be openly shared in a similar manner (see details below).
+**How?** Resources on this repository are openly accessible. Previews are available to showcase the resource content without needing to download a file. If users make edits or improvements of the resource, it is expected that the updated resource(s) will be openly shared in a similar manner (see details below).
 
 
 ## Overview of OPOL Engagement Process
