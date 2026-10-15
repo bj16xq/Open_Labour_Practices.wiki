@@ -7,7 +7,7 @@ This page explains each resource regarding the following details:
 
 Everything here has the open license CC-BY 4.0. Additional details can be found within the resources themselves.
 
-Sections Based on Resource Type:
+**Sections Based on Resource Type:**
 1. General Organized Labour Resources (e.g., for membership meetings)
 2. Occupational Health and Safety Resources
 
@@ -50,3 +50,12 @@ Sections Based on Resource Type:
 | **Who uses it?** | Representatives on a Joint Health and Safety Committee at their workplace. |
 | **Why is it used?** | If you are wrapping up a term on a JHSC, whether or not you are continuing the role in the future, this guide helps one to reflect on concrete take-aways that inform future JHSC representation. |
 |**How is it used?** | Step 1: Go to the template [file page](https://github.com/bj16xq/Open_Labour_Practices/blob/main/JHSC%20Rep%20Reflection%20Guide.md).<br>Step 2: Review the guide.<br>Step 3: Discuss with the JHSC Co-Chair about playing the reflection game or, if your union has several JHSC representatives, arrange a meeting with them to play the reflection game. |
+
+## Health and Safety Tip of the Month
+
+| | |
+| -- | -- |
+| **What is this resource?** | A spreadsheet featuring various tips about health and safety in various categories (law, safety in practice, health/wellness). |
+| **Who uses it?** | Union Health and Safety Officer and/or Union Health and Safety Committee. |
+| **Why is it used?** | To disseminate useful health and safety information to members in an engaging fashion. |
+|**How is it used?** | Step 1: Go to the template [file page](https://github.com/bj16xq/Open_Labour_Practices/blob/main/JHSC%20Rep%20Reflection%20Guide.md).<br>Step 2: Set up a monthly plan to include one tip in each newsletter.<br>Step 3: Communicate to the person creating the newsletter about this "tip of the month." | 
