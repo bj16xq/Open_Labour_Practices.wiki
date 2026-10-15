@@ -38,7 +38,7 @@ Sections Based on Resource Type:
 | **What is this resource?** | A guide to catalyse reflective practice on participation on an executive committee. |
 | **Who uses it?** | Executive members of a union, local, or council, or other similar body. |
 | **Why is it used?** | If you are wrapping up a term on a JHSC, whether or not you are continuing the role in the future, this guide helps one to reflect on concrete take-aways that inform future JHSC representation. |
-|**How is it used?** | Simply go to the template [file page](https://github.com/bj16xq/Open_Labour_Practices/blob/main/JHSC%20Rep%20Reflection%20Prompts%20v1.1.pdf) and click the "Download raw file" button on the right side. |
+|**How is it used?** | Coming soon! |
 
 # 2. Occupational Health and Safety Resources
 
@@ -49,4 +49,4 @@ Sections Based on Resource Type:
 | **What is this resource?** | A guide to catalyse reflective practice on participation on a Joint Health and Safety Committee. |
 | **Who uses it?** | Representatives on a Joint Health and Safety Committee at their workplace. |
 | **Why is it used?** | If you are wrapping up a term on a JHSC, whether or not you are continuing the role in the future, this guide helps one to reflect on concrete take-aways that inform future JHSC representation. |
-|**How is it used?** | Simply go to the template [file page](https://github.com/bj16xq/Open_Labour_Practices/blob/main/JHSC%20Rep%20Reflection%20Prompts%20v1.1.pdf) and click the "Download raw file" button on the right side. |
+|**How is it used?** | Step 1: Go to the template [file page](https://github.com/bj16xq/Open_Labour_Practices/blob/main/JHSC%20Rep%20Reflection%20Guide.md).<br>Step 2: Review the guide.<br>Step 3: Discuss with the JHSC Co-Chair about playing the reflection game or, if your union has several JHSC representatives, arrange a meeting with them to play the reflection game. |
